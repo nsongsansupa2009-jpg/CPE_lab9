@@ -3,7 +3,15 @@
 #include<string>
 using namespace std;
 
-//[Missing Code 1] Write definition of the function findGrade() here.
+char findGrade(double score){
+    char grade;
+    if (score>90.0) grade = 'A' ;
+    if (score>75.0 && score<=90.0) grade = 'B' ;
+    if (score>60.0 && score<=75.0) grade = 'C' ;
+    if (score>45.0 && score<=60.0) grade = 'D' ;
+    if (score<=45.0) grade = 'F' ;
+    return grade ;
+}
 
 int main(){
 	//Input the number of students
@@ -17,9 +25,9 @@ int main(){
 	while(i < N){
 		cout << "Name of student " << i+1 << ": ";
 		cin.ignore();
-		//[Missing Code 2] Get name of the i-th students that may include whitespace.
+		getline(cin,name[i]) ;
 		cout << "Score of student " << i+1 << ": ";
-		//[Missing Code 3] Get score of the i-th students.
+		cin >> score[i] ;
 		i++;
 	}
 	
